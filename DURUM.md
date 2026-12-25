@@ -20,8 +20,8 @@ Android öncelikli, çevrimdışı görsel roman. iOS dağıtımı ayrıca tekni
 - [x] APK üzerinde test metni görüntülendi.
 
 ### Henüz tamamlandı diye işaretlenmeyenler
-- [ ] Git deposu oluşturulması ve ilk commit.
-- [ ] Bu destek dosyalarının mevcut projeye eklenmesi.
+- [x] Git deposu oluşturuldu, ilk commit alındı ve GitHuba yüklendi.
+- [x] README, DURUM ve Git destek dosyaları projeye eklendi ve GitHuba yüklendi.
 - [ ] Faz 0'ın kullanıcı tarafından son kontrolü ve ONAY'ı.
 
 ## Doğrulama notları
